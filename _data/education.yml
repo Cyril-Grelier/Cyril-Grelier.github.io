@@ -1,6 +1,6 @@
 education:
   - degree: Associate professor in computer science
-    degreefr: Maître de conferences en informatique
+    degreefr: Maître de conférences en informatique
     university: <a href="https://www.loria.fr/" target="_blank">LORIA</a> - <a
       href="https://iut-metz.univ-lorraine.fr/" target="_blank">IUT de Metz</a>
     time: 2025-...
@@ -84,7 +84,8 @@ education:
       Spécialisation informatique industrielle
   - degree: Year of scientific upgrading
     degreefr: ARS -- Année de Remise à niveau Scientifique
-    university: <a href="https://www.uco.fr/" target="_blank">Université Catholique
+    university:
+      <a href="https://www.uco.fr/" target="_blank">Université Catholique
       de l'Ouest</a>
     time: 2014
     details: |

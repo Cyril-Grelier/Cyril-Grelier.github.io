@@ -8,7 +8,7 @@ order: 1
 
 {% assign education = site.data.education.education %}
 
-<button id="lang-toggle" class="toggle-btn">FR</button>
+<button id="lang-toggle" class="toggle-btn">🇫🇷 FR</button>
 
 <div class="hidden" id="fr-section">
   <section>
@@ -50,14 +50,14 @@ order: 1
     if (currentLang === 'fr') {
       frSection.classList.add('hidden');
       enSection.classList.remove('hidden');
-      toggleBtn.textContent = 'FR';
+      toggleBtn.textContent = '🇫🇷 FR';
       title.textContent = 'Education & Career';
       currentLang = 'en';
 
     } else {
       enSection.classList.add('hidden');
       frSection.classList.remove('hidden');
-      toggleBtn.textContent = 'EN';
+      toggleBtn.textContent = '​🇬🇧​ EN';
       title.textContent = 'Éducation & Carrière';
       currentLang = 'fr';
     }
