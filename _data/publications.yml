@@ -232,6 +232,17 @@ publications:
     #       preprint: https://arxiv.org/abs/2304.12146
     #       id: EVOCOP2022_extended
 
+    - title: Reports
+      # intro: |
+      #   the conferences
+      papers:
+        - title: Rapport de Prospective du GDR Recherche Opérationnelle et Décision (ROD)
+          link: https://hal.science/hal-05645277
+          authors: Christian Artigues, Nadia Brauner, Pierre Fouilhoux et al.
+          conference: "Contribution : D.2 Sciences Ouvertes"
+          id: Prospective_GDR_ROD_2026
+          hal: https://hal.science/hal-05645277
+
     - title: Thesis
       papers:
         - title: Métaheuristiques Guidées par l’Apprentissage pour la Coloration de Graphe
